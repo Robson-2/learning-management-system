@@ -31,8 +31,6 @@ Before you begin, ensure you have the following installed:
 ## 🛠️ Installation
 
 ### Option 1: Using shadcn CLI (Recommended)
-
-1. Download the project ZIP from v0
 2. Extract the files to your desired location
 3. Run the shadcn CLI setup command:
 
